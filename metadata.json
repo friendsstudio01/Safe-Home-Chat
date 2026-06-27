@@ -1,0 +1,12 @@
+{
+  "name": "Safe Home Chat",
+  "description": "Safe Home Chat - A premium, secure, AI-powered cyber-security messaging app featuring secure chats, group conversations, emergency SOS center, real-time security health monitoring, and advanced AI assistant features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

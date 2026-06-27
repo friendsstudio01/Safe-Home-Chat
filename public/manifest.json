@@ -1,0 +1,39 @@
+{
+  "short_name": "SafeHomeChat",
+  "name": "Safe Home Chat - Secure Cryptographic Messaging Platform",
+  "description": "Premium, secure, AI-powered cyber-security messaging application featuring secure chats, group conversations, emergency SOS center, and real-time security monitoring.",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#03060a",
+  "theme_color": "#02e0ff",
+  "display": "standalone",
+  "orientation": "portrait",
+  "categories": ["communication", "utilities", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Emergency SOS",
+      "short_name": "SOS",
+      "url": "/?screen=EMERGENCY_SOS",
+      "description": "Trigger strategic regional distress signal"
+    },
+    {
+      "name": "SRE Diagnostics",
+      "short_name": "DevOps",
+      "url": "/?screen=DEVOPS_CENTER",
+      "description": "Launch health performance and audit terminal"
+    }
+  ]
+}
